@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>双语对照翻译 · 隐私政策</title>
+<meta name="description" content="Microsoft Edge 扩展「双语对照翻译」的隐私政策与支持联系方式。" />
+<style>
+  :root { --ink:#161a1d; --ink-2:#3d464d; --ink-3:#6b767e; --line:#e3e7e9; --bg:#fbfbfa; --accent:#0f766e; --accent-soft:#e8f4f2; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15.5px/1.8 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+  main { max-width: 780px; margin: 0 auto; padding: 56px 24px 96px; }
+  h1 { font-size: 30px; margin: 0 0 6px; }
+  .sub { color: var(--ink-3); font-size: 13.5px; margin: 0 0 28px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; }
+  p, li { color: var(--ink-2); }
+  ul { padding-left: 22px; }
+  .card { background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 6px; padding: 14px 18px; margin: 16px 0; }
+  .support { background: var(--accent-soft); border-radius: 6px; padding: 14px 18px; margin: 12px 0 0; }
+  a { color: var(--accent); }
+  code { background: #f2f5f5; padding: 1px 5px; border-radius: 3px; font-family: Consolas, monospace; font-size: 13px; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink-3); font-size: 12.5px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>双语对照翻译 · 隐私政策</h1>
+  <p class="sub">生效日期：2026-11-20 ｜ 最后更新：2026-12-13 ｜ 适用于 Microsoft Edge 扩展「双语对照翻译」</p>
+
+  <div class="card">
+    <b>一句话说明：</b>默认情况下，页面文本由本机翻译模型处理，不会离开你的设备；只有你主动启用并配置了「自填模型 API」时，待翻译文本才会发送到你填写的服务地址。
+  </div>
+
+  <h2>1. 我们收集什么</h2>
+  <p>扩展不收集、不上传、不出售你的个人信息，也不创建账号、不记录浏览历史、不做遥测统计。</p>
+
+  <h2>2. 默认翻译方式</h2>
+  <p>默认使用 Microsoft Edge 内置的 Translator API。该能力在本机推理，页面文本不离开设备；首次使用英→中翻译时需要下载语言模型，模型下载完成后可离线使用。</p>
+
+  <h2>3. 自填模型 API（可选）</h2>
+  <ul>
+    <li>当你主动启用并配置「我的模型 API」时，扩展会把当前页面的<strong>待翻译文本</strong>发送到你填写的 Base URL（OpenAI 兼容接口）。</li>
+    <li>接收方由你自行选择；其数据处理方式、留存策略与计费规则由该服务提供方决定，与本扩展作者无关。</li>
+    <li>扩展不会内置作者的 Key、不会搭建中转服务、不会代收费用。</li>
+    <li>API Key 仅保存在你本机的扩展存储中（<strong>明文存储</strong>），作者无法访问。请使用可随时吊销、并设置额度上限的 Key；公共电脑使用后请点击「清除 Key」。</li>
+  </ul>
+
+  <h2>4. 本地存储的数据</h2>
+  <ul>
+    <li><b>设置</b>：引擎选择、展示模式、站点规则（<code>chrome.storage.local</code>）。</li>
+    <li><b>API Key</b>：仅本机保存，不进入日志、不进入缓存、不随诊断导出。</li>
+    <li><b>译文缓存</b>：保存在本机 IndexedDB，用于减少重复请求，默认保留 30 天，可随时清除。</li>
+  </ul>
+  <p>卸载扩展会清除上述本地数据；你也可以在设置页随时清除 Key 与缓存。</p>
+
+  <h2>5. 权限用途</h2>
+  <ul>
+    <li><code>storage</code>：保存设置、站点规则与译文缓存。</li>
+    <li><code>activeTab</code>：你点击扩展图标、快捷键或右键菜单时，临时访问当前标签页以注入翻译。</li>
+    <li><code>scripting</code>：按需注入内容脚本，不在安装时向所有网站注入。</li>
+    <li><code>contextMenus</code>：提供「翻译本页」右键入口。</li>
+    <li><code>commands</code>：提供 Alt+T / Alt+H 快捷键。</li>
+    <li><code>optional_host_permissions</code>：仅当你测试或使用自填 API 时，申请你所填 Base URL 域名的访问权限。</li>
+  </ul>
+
+  <h2>6. 第三方</h2>
+  <p>除你主动配置的自填 API 服务外，扩展不与任何第三方共享数据。内置翻译由浏览器本机能力完成，不构成数据外发。</p>
+
+  <h2>7. 儿童隐私</h2>
+  <p>本扩展不面向 13 岁以下儿童，也不主动收集任何年龄信息。</p>
+
+  <h2>8. 政策变更</h2>
+  <p>如本政策发生实质性变化，我们会在扩展更新说明中注明，并更新本页面的生效日期。</p>
+
+  <h2>9. 联系方式与支持</h2>
+  <div class="support">
+    <p style="margin:0 0 6px"><b>隐私问题、使用反馈、缺陷报告</b>，都可以发邮件到：</p>
+    <p style="margin:0;font-size:17px"><a href="mailto:swcpsy2026@163.com">swcpsy2026@163.com</a></p>
+    <p style="margin:8px 0 0;color:var(--ink-3);font-size:13px">这是本扩展的专用支持邮箱，通常 3 个工作日内回复。邮件中请注明 Edge 版本与扩展版本（设置页底部可见）。</p>
+  </div>
+
+  <footer>
+    本页面同时用作 Edge 加载项商店的隐私政策链接与支持入口。最后更新：2026-12-13。
+  </footer>
+</main>
+</body>
+</html>
